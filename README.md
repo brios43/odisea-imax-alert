@@ -63,9 +63,6 @@ pkill -f monitor_entradas_odisea.py
   resetear y empezar de cero, borrá ese archivo.
 - **La compu tiene que estar despierta.** Si se suspende, el bot deja de
   chequear hasta que vuelva. En el log se nota como un hueco de tiempo.
-- **Es un script suelto, no un servicio.** Si reiniciás la máquina hay que
-  volver a levantarlo a mano. En macOS se puede envolver en un `launchd` plist
-  y en Linux en una unit de systemd, pero eso no está incluido acá.
 - **Si la peli cambia de ID** (`FILM_ID = 5875`) o el cine de `HOUSE_ID = 3204`,
   el bot va a loguear "0 conocidas" para siempre sin avisar de nada. Ahí hay que
   sacar los IDs nuevos mirando las requests que hace la web.
@@ -91,8 +88,7 @@ llamada a `api.voyalcine.net`. El `filmid` está en la URL de la página; el
 
 Proyecto personal, sin relación con Showcase ni con ntfy. Usa una API pública no
 documentada que puede cambiar o dejar de funcionar en cualquier momento. El
-intervalo de 5 minutos es deliberadamente conservador — no lo bajes a algo que
-haga ruido en su infraestructura.
+intervalo de 5 minutos es deliberadamente conservador.
 
 ## Licencia
 
